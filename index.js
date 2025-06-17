@@ -1,3 +1,4 @@
+require('dotenv').config()
 const express = require('express')
 const cors = require('cors')
 const app = express()
@@ -7,7 +8,7 @@ const admin = require('firebase-admin')
 const serviceAccount = require('./firebase-service-key.json')
 const { MongoClient, ServerApiVersion, ObjectId } = require('mongodb')
 const port = process.env.PORT || 3000
-require('dotenv').config()
+
 //middlewere
 app.use(cors())
 app.use(express.json())
@@ -61,7 +62,7 @@ const verifyFirebaseToken = async (req, res, next) => {
 async function run() {
   try {
     // Connect the client to the server	(optional starting in v4.7)
-    await client.connect()
+    // await client.connect()
 
     const foodsCollection = client.db('FoodTraker').collection('foods')
     const notesCollection = client.db('FoodTraker').collection('notes')
@@ -253,61 +254,16 @@ async function run() {
     })
     // Update food
     app.put('/foods/:id', async (req, res) => {
-      try {
-        const { id } = req.params
-        const {
-          foodTitle,
-          foodImage,
-          category,
-          quantity,
-          expiryDate,
-          description,
-        } = req.body
-
-        if (!ObjectId.isValid(id)) {
-          return res.status(400).json({ error: 'Invalid food ID' })
-        }
-
-        // Validation
-        if (!foodTitle || !category || !quantity || !expiryDate) {
-          return res.status(400).json({
-            error: 'Required fields: foodTitle, category, quantity, expiryDate',
-          })
-        }
-
-        const updateData = {
-          foodTitle,
-          foodImage: foodImage || '',
-          category,
-          quantity,
-          expiryDate,
-          description: description || '',
-          updatedAt: new Date(),
-        }
-
-        const result = await foodsCollection.updateOne(
-          { _id: new ObjectId(id) },
-          { $set: updateData }
-        )
-
-        if (result.matchedCount === 0) {
-          return res.status(404).json({ error: 'Food not found' })
-        }
-
-        // Return updated food with calculated status
-        const updatedFood = await foodsCollection.findOne({
-          _id: new ObjectId(id),
-        })
-        const foodWithStatus = {
-          ...updatedFood,
-          calculatedStatus: calculateStatus(updatedFood.expiryDate),
-        }
-
-        res.json(foodWithStatus)
-      } catch (error) {
-        console.error('Error updating food:', error)
-        res.status(500).json({ error: 'Internal server error' })
-      }
+     const id = req.params.id
+     const updateDoc = req.body
+     const query= {_id:new ObjectId(id)}
+     const options = { upsert: true };
+     const doc = {
+      $set:updateDoc
+     }
+     const result = await foodsCollection.updateOne(query, doc,options)
+      res.send(result)
+     
     })
     // ✅ DELETE route - Specific note delete korar jonno (optional)
     app.delete(
