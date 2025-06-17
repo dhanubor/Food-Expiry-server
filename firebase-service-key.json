@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "foodexpirytracker-b19c4",
+  "private_key_id": "1f46b228aae01b2aca72c5822b0c3c85d255293e",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvAIBADANBgkqhkiG9w0BAQEFAASCBKYwggSiAgEAAoIBAQDBbyn/OAjTYdeU\n0RRtEB1FWqLVIn5vTG2hoZ7KpZkK7YP1z6KV2VXjRCjqpPvsweVbtCub4+a6zkM+\nDbYjhxKyPCizmuKg47lFh4uW+bBLj1xTqDe8xgINK6qFj25vN7NsESyY3Y5qdVFK\n5bGFjcgXNYUsgwIkfhYisEthGdWIim4M7S95sO9fHGcrrwHe79XCGcs2Xq7sL1A2\nBCSlhCjIc2mqr7XzER/6pDeteSo5DOBuq9n25VgfzdBEP+6+ivn0bWr+Gix3AqhK\nuVzcmsF1DQWvQq0fah+kz1sJe4tjmRND19SmefwqauFK0V7dmMm/gBwaaQSlJWy5\noA6vzJ+zAgMBAAECggEAHUgXhUKKwiZSt6eU3ikCfVVfRpYOVLPZpA5EFuzNh5l1\nO0M/cKFcqTwlWNaOf68fFMGSmRUoADRUJTMh1Nalg7oBS/r7fpvVF+DmcSgtbKrF\nhlvLIDZLPjTTf0dl/Mu49fgoQPXHvCGJTlC0uFZs/pJurVJ3AxDb3KFvr8HKO30R\neVLEbj6YYKy8Jk2LpGqcWiSOKsgh/ouy1qIQlWn6PxvhSLx8AkJfxZN8uKq9U8Ru\nRRlCnECXUsmcVh3M+Jl8zuRx+nzL0/Xc8V36v6YF0B0rfabrYd1V7hIpLYbSyEOG\nUwxjg+p2plRx9QjBwWG7+422qoy7uUca8384II3YoQKBgQDzf1rRM5uwyH6brF/v\nyU5FxwHKqcY6CYTY2MpygHzXEdFSF4IMBdbyGI26lQGX+jcuyCEcRIUnlCI2aanj\n/NpLqyZ7hpvAF2dZ2vt4fsAsRrbklbf9rg/u2qC//K5NXFPLgGAp4WqX3NK/bfs7\nXtU2ItzX+wyR/EduqjgaUcvpkwKBgQDLXcEmMBalzYVMW85FHQsWH0YUoikBS3k+\nR+RcHRwBezp7Z4YD/7OscQlyDTncSDU7vLPoBipoQYB8yKTv+6Fk5uZ7em7IN5nN\nu0/GCfqGb0PHnXfsuq61jz0JZ+HY/4IuMr4wQ8FiPnzaon7+kek4TxLYxRd7sfV/\nnvAhEOnFYQKBgDtU3+sz2Q71e6wxD1tdQN5NxIj+X1fK8/zmrkXCOykopUmMgtqt\nHZf2FarOHgpLJOEYUMETjSJ8vO1nR8dO2F4xwPm+bfsbeMpzSm0s7WScgnomZSPC\nIw2/ZgYB6vLcuWpPyJ7L125Tl2KfyOTJkchULF3QRVrZDwrPHUaEgdxTAoGAD6oR\nDpf1pp/F/LO1l609BV8zTrOO5QKjPCDdfhrf5V1Qi+DVeclgVY//YkGSi10kfI10\nbhLLgWxKMVJjIfkH3XXLmwc7MUDXH/mlk2OBYImBdwayDhHzExkNYoQV6VkE9foC\nnEUbyC14AH8zuPgUNroggYHs5SI3/rSHWoSq/QECgYAWHnSqXGEpvWmpMEBTVU4d\n+r+QmwcINKW2AltQSbPZD2tbN5eCdqyUuLbHgb5tZRVnznxrjA+aC3uHDEsjSar7\ncxiqh2/f50z4aykvUNSsuhooi4byzhD564imrMap6vEAWrs/Lv223thO8+xXOEoE\nJgSQ2Bddk2SWe74J9+3ZaQ==\n-----END PRIVATE KEY-----\n",
+  "client_email": "firebase-adminsdk-fbsvc@foodexpirytracker-b19c4.iam.gserviceaccount.com",
+  "client_id": "102467173786991549557",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-fbsvc%40foodexpirytracker-b19c4.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
